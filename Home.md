@@ -37,7 +37,19 @@
 ### Business Question 9: 
 
 
-### Business Question 10: 
+### Business Question 10: How can we predict and minimise customer churn?
+**Data and Analysis:** The first model used a banking customer churn dataset with actual labels, prioritising recall due to the high churn costs. Age and number of products are key predictors. The second model, trained on the UCI Credit Card dataset, required assumed churn definitions. Customer churns if they:
+
+- Have had no payments for the last two months
+- Have decreased card usage over the past three months
+- Make large, sudden payments to settle their debt.
+
+Bill amounts were the strongest predictors. Lacking labels, we balanced recall and F1. Both models use Random Forest.
+
+**Key Insight:** Older customers and those with fewer products are more likely to churn, requiring targeted retention efforts. Customers with higher outstanding credit balances are also more likely to churn.
+
+**Business Impact:** To reduce churn, the bank should focus on older customers, single-product users, and those with high outstanding balances, providing personalised support and incentives.
+
 
 
 ## Insights and Business Impact
