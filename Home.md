@@ -1,7 +1,7 @@
 # DSA3101 Group 13 Project Wiki
 
 
-## 1) Project Overview (context and background for your project)
+## 1) Project Overview
 
 Objective:
 This project aims to develop an Artificial Intelligence (AI)-driven system using Machine Learning (ML) techniques to create personalised marketing campaigns for a bank. By leveraging customer data, the system seeks to enhance engagement, boost conversion rates, and optimise marketing resource allocation, improving the bank’s overall marketing Return on Investment (ROI).
@@ -17,8 +17,7 @@ Ineffective marketing strategies lead to wasted resources, lower engagement, and
 
 ## 2) Answers to the 10 Business Questions 
 
-### Business Question 1: How can we segment customers effectively based on their banking behavior and
-preferences?
+### Business Question 1: How can we segment customers effectively based on their banking behavior and preferences?
 
 **Data and Analysis**: 
 
