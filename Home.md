@@ -1,10 +1,30 @@
 # DSA3101 Group 13 Project Wiki
 
 
-## Project Overview
+## 1) Project Overview (context and background for your project)
 
+Objective:
+This project aims to develop an Artificial Intelligence (AI)-driven system using Machine Learning (ML) techniques to create personalised marketing campaigns for a bank. By leveraging customer data, the system seeks to enhance engagement, boost conversion rates, and optimise marketing resource allocation, improving the bank’s overall marketing Return on Investment (ROI).
 
-### Business Question 1: 
+Problem Statement:
+The bank’s marketing efforts are inefficient due to the underutilisation of customer data. Despite having a wealth of data on customer behaviours, preferences and needs, the bank’s marketing strategies fail to effectively engage customers, resulting in suboptimal engagement and conversions.
+
+Industry Context:
+In today's competitive banking industry, personalised marketing is essential for customer retention and acquisition. Customers are now expecting banks to develop personalised banking experience for them. Hence, banks must move beyond traditional, one-size-fits-all strategies to data-driven approaches that cater to individual customer preferences. Properly leveraging customer data is crucial for staying competitive and ensuring sustained growth in a crowded market.
+
+Why It’s a Problem:
+Ineffective marketing strategies lead to wasted resources, lower engagement, and missed opportunities. By not using customer data effectively, the bank is failing to target the right people with the right messages, which directly impacts marketing ROI. Solving this problem is critical for improving customer satisfaction, increasing conversions, and driving long-term growth for the bank.
+
+## 2) Answers to the 10 Business Questions 
+
+### Business Question 1: How can we segment customers effectively based on their banking behavior and
+preferences?
+
+**Data and Analysis**: 
+
+**Key Insight**: 
+
+**Business Impact**: 
 
 
 ### Business Question 2: What factors are most strongly correlated with customer engagement in marketing campaigns?
@@ -16,10 +36,22 @@
 **Business Impact:** To increase customer engagement, the business should focus on strategies to encourage longer sessions, maintain customer loyalty, and ensure timely follow-ups to keep engagement levels high. This analysis also helps to identify and establish relevant key performance indicators (KPIs) to track customer engagement over time, optimizing resource allocation and minimizing inefficiencies.
 
 
-### Business Question 3: 
+### Business Question 3: How do customer behaviors vary across different segments?
+
+**Data and Analysis**: 
+
+**Key Insight**: 
+
+**Business Impact**: 
 
 
-### Business Question 4: 
+### Business Question 4: What are the key performance indicators (KPIs) for assessing the success of marketing campaigns?
+
+**Data and Analysis**: 
+
+**Key Insight**: 
+
+**Business Impact**: 
 
 
 ### Business Question 5: How could real-time segmentation enhance the accuracy of our marketing campaigns?
@@ -31,19 +63,43 @@
 **Business Impact:** For example, if a customer who usually makes small, routine purchases suddenly starts spending large amounts internationally, they can be moved to a "High-Value Customer" segment. As a result, the bank can immediately offer them exclusive credit card perks or investment opportunities, rather than generic promotions that might not be relevant anymore. By delivering more timely and personalised offers, banks can improve customer engagement, satisfaction, and conversion rates.
 
 
-### Business Question 6: 
+### Business Question 6: How can we predict individual customer preferences and needs for marketing purposes?
+
+**Data and Analysis**: 
+
+**Key Insight**: 
+
+**Business Impact**: 
 
 
-### Business Question 7: 
+### Business Question 7: What strategies can we implement to optimize marketing campaigns in real-time?
+
+**Data and Analysis**: 
+
+**Key Insight**: 
+
+**Business Impact**: 
 
 
-### Business Question 8: 
+### Business Question 8: How can we measure and maximize the return on investment (ROI) for personalized marketing efforts?
+
+**Data and Analysis**: 
+
+**Key Insight**: 
+
+**Business Impact**: 
 
 
-### Business Question 9: 
+### Business Question 9: How can we balance personalization with cost-effectiveness in marketing campaigns?
+
+**Data and Analysis**: 
+
+**Key Insight**: 
+
+**Business Impact**: 
 
 
-### Business Question 10: How can we predict and minimise customer churn?
+### Business Question 10: How can we use machine learning to predict and mitigate customer churn?
 **Data and Analysis:** The first model used a banking customer churn dataset with actual labels, prioritising recall due to the high churn costs. Age and number of products are key predictors. The second model, trained on the UCI Credit Card dataset, required assumed churn definitions. Customer churns if they:
 
 - Have had no payments for the last two months
@@ -57,13 +113,12 @@ Bill amounts were the strongest predictors. Lacking labels, we balanced recall a
 **Business Impact:** To reduce churn, the bank should focus on older customers, single-product users, and those with high outstanding balances, providing personalised support and incentives.
 
 
-
-## Insights and Business Impact
-
-
-## Recommendations
+## 3) Insights and Business Impact
 
 
-## Conclusion and Next Steps
+## 4) Recommendations
+
+
+## 5) Conclusion and Next Steps
 
 
