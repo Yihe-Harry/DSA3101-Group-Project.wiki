@@ -22,13 +22,7 @@
 ### Business Question 4: 
 
 
-### Business Question 5: How could real-time segmentation enhance the accuracy of our marketing campaigns?
-
-**Data and Analysis:** Traditional customer segmentation is based on static data, where updates happen periodically, such as every month or quarter. This can lead to outdated targeting, missed opportunities, and inefficient marketing efforts. On the other hand, real-time segmentation continuously updates customer profiles as new transactions, behaviours, and engagement data come in, ensuring more accurate and timely targeting.
-
-**Key Insight:** Real-time segmentation dynamically updates customer groups based on their latest behaviour, transactions, and interactions. This allows banks to quickly recognise shifts in customer needs and preferences, which makes their marketing efforts more precise and effective.
-
-**Business Impact:** For example, if a customer who usually makes small, routine purchases suddenly starts spending large amounts internationally, they can be moved to a "High-Value Customer" segment. As a result, the bank can immediately offer them exclusive credit card perks or investment opportunities, rather than generic promotions that might not be relevant anymore. By delivering more timely and personalised offers, banks can improve customer engagement, satisfaction, and conversion rates.
+### Business Question 5:
 
 
 ### Business Question 6: 
