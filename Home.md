@@ -116,7 +116,11 @@ Bill amounts were the strongest predictors. Lacking labels, we balanced recall a
 
 
 ## 4) Recommendations
-We can start by developing predictive models to segment customers based on behavior and risk factors, enabling early identification of high-risk customers. Once identified, we can apply personalised retention strategies such as targeted promotions, exclusive offers, and tailored customer support. This approach aims to enhance customer loyalty, reduce churn, and improve long-term engagement and value for the bank.
+We can start by developing predictive models to segment customers based on behavior and risk factors, enabling early identification of high-risk customers. Once identified, we can apply personalised retention strategies such as targeted promotions, exclusive offers, and tailored customer support. This approach aims to enhance customer loyalty, reduce churn, and improve long-term engagement and value for the bank. <br>
+
+We can also leverage the key performance indicators (KPIs) identified to better track and measure marketing success. By continuously monitoring these indicators, the bank can adjust its strategies in real-time, ensuring they remain aligned with customer needs and preferences.
+Additionally, continuous KPI analysis will help identify underperforming areas, enabling the bank to reallocate marketing resources more efficiently and maximise the overall impact of its campaigns, ultimately leading to improved customer satisfaction and higher ROI.
+
 
 
 ## 5) Conclusion and Next Steps
