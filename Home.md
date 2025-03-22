@@ -73,11 +73,15 @@ Ineffective marketing strategies lead to wasted resources, lower engagement, and
 
 ### Business Question 7: What strategies can we implement to optimize marketing campaigns in real-time?
 
-**Data and Analysis**: We used the 
+**Data and Analysis**: We used data on the number of clicks and impressions for each customer to build an engagement profile. 
 
-**Key Insight**: 
+The algorithm is as follows: We first define an upper engagement threshold (e.g. 10% CTR (click through rate)). Then, when customer data is retrieved every interval, if the updated CTR of a customer exceeds the engagement threshold, we send an ad which features a similar product to that customer on the platform that he/she uses the most, determined by the number of impressions on each platform. The higher the CTR, the more ads regarding similar products we will send.
 
-**Business Impact**: 
+Conversely, we define a lower engagement threshold (e.g. 2% CTR). Similarly, when customer data is retrieved every interval, if the updated CTR of a customer falls below the engagement threshold, we stop sending ads regarding the previously advertised product. 
+
+**Key Insight**: Since a high CTR on ads featuring a specific product indicates high interest, it is reasonable to assume that the customer will like similar products.
+
+**Business Impact**: This ensures that we maximize customer engagement, optimizing customer retention.
 
 
 ### Business Question 8: How can we measure and maximize the return on investment (ROI) for personalized marketing efforts?
