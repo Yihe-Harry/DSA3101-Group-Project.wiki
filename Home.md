@@ -9,9 +9,11 @@
 
 ### Business Question 2: What factors are most strongly correlated with customer engagement in marketing campaigns?
 
-**Data and Analysis: ** We analyzed historical data on customer interactions with marketing campaigns, including email open rates, click-through rates, and social media engagement, using statistical methods to identify key drivers of customer response.
-**Key Insight: ** Customers who engaged more frequently with personalized content and promotions had higher interaction rates, suggesting that relevance and personalization are strong drivers of engagement.
-**Business Impact: ** To increase customer engagement, the business should focus on delivering more personalized, targeted content in marketing campaigns, with an emphasis on understanding customer preferences and behaviors to improve response rates.
+**Data and Analysis:** We analyzed historical data on customer interactions with marketing campaigns, including email open rates, click-through rates, and social media engagement. Statistical methods were used to identify the strongest predictors of engagement.
+
+**Key Insight:** Session duration, previous loyalty (poutcome), and the time since the last contact (pdays) were found to strongly correlate with customer engagement. Customers who had longer session durations, a history of loyalty, and more recent interactions were more likely to engage with marketing campaigns.
+
+**Business Impact:** To increase customer engagement, the business should focus on strategies to encourage longer sessions, maintain customer loyalty, and ensure timely follow-ups to keep engagement levels high. Identify and establish relevant key performance indicators (KPIs) to track customer engagement over time, optimizing resource allocation and minimizing inefficiencies.
 
 
 ### Business Question 3: 
