@@ -3,16 +3,16 @@
 
 ## 1) Project Overview
 
-Objective:
+**Objective:**
 This project aims to develop an Artificial Intelligence (AI)-driven system using Machine Learning (ML) techniques to create personalised marketing campaigns for a bank. By leveraging customer data, the system seeks to enhance engagement, boost conversion rates, and optimise marketing resource allocation, improving the bank’s overall marketing Return on Investment (ROI).
 
-Problem Statement:
-The bank’s marketing efforts are inefficient due to the underutilisation of customer data. Despite having a wealth of data on customer behaviours, preferences and needs, the bank’s marketing strategies fail to effectively engage customers, resulting in suboptimal engagement and conversions.
+**Problem Statement:**
+The bank’s marketing efforts are inefficient due to the underutilisation of customer data. These strategies fail to effectively engage customers, resulting in suboptimal engagement and conversions. Hence, this project aims to utilise the large amounts of data available to segment customers, predict their needs, and personalize marketing campaigns to enhance engagement.
 
-Industry Context:
+**Industry Context:**
 In today's competitive banking industry, personalised marketing is essential for customer retention and acquisition. Customers are now expecting banks to develop personalised banking experience for them. Hence, banks must move beyond traditional, one-size-fits-all strategies to data-driven approaches that cater to individual customer preferences. Properly leveraging customer data is crucial for staying competitive and ensuring sustained growth in a crowded market.
 
-Why It’s a Problem:
+**Why It’s a Problem:**
 Ineffective marketing strategies lead to wasted resources, lower engagement, and missed opportunities. By not using customer data effectively, the bank is failing to target the right people with the right messages, which directly impacts marketing ROI. Solving this problem is critical for improving customer satisfaction, increasing conversions, and driving long-term growth for the bank.
 
 ## 2) Answers to the 10 Business Questions 
