@@ -17,13 +17,13 @@ Ineffective marketing strategies lead to wasted resources, lower engagement, and
 
 ## 2) Answers to the 10 Business Questions 
 
-### Business Question 1: How can we segment customers effectively based on their banking behavior and preferences?
+### Business Question 1: How can we segment customers effectively based on their banking behavior and preferences? (by Eugene)
 
-**Data and Analysis**: 
+**Data and Analysis**: We used data on customer attributes and their respective propensity to take up credit cards to build a segmentation model using Decision Tree (K-means? for rachel).  Features like income and age were important predictors.
 
-**Key Insight**: 
+**Key Insight**: Customers with higher income and age tended to take up credit cards on average, indicating that both age and income are strong positive predictors of credit card ownership.
 
-**Business Impact**: 
+**Business Impact**: Prioritizing the upselling and promotion of credit cards to older individuals with high income can increase ROI for our marketing campaigns.
 
 
 ### Business Question 2: What factors are most strongly correlated with customer engagement in marketing campaigns?
@@ -35,13 +35,13 @@ Ineffective marketing strategies lead to wasted resources, lower engagement, and
 **Business Impact:** To increase customer engagement, the business should focus on strategies to encourage longer sessions, maintain customer loyalty, and ensure timely follow-ups to keep engagement levels high. This analysis also helps to identify and establish relevant key performance indicators (KPIs) to track customer engagement over time, optimizing resource allocation and minimizing inefficiencies.
 
 
-### Business Question 3: How do customer behaviors vary across different segments?
+### Business Question 3: How do customer behaviors vary across different segments? (by Eugene) 
 
-**Data and Analysis**: 
+**Data and Analysis**: We used data on customer demographics like income and age to gain insights on digital engagement and transaction activity using exploratory data analysis.
 
-**Key Insight**: 
+**Key Insight**: Across all channels, customers of age group 21-29 had the highest engagement compared to all other age groups, and engagement rate generally decreases with age. Customers with higher income also tended to have higher transaction frequency and amount on average.
 
-**Business Impact**: 
+**Business Impact**: Targeting our marketing ads by increasing number of impressions/clicks towards younger customers can increase overall engagement and improve customer retention. 
 
 
 ### Business Question 4: What are the key performance indicators (KPIs) for assessing the success of marketing campaigns?
@@ -62,9 +62,9 @@ Ineffective marketing strategies lead to wasted resources, lower engagement, and
 **Business Impact:** For example, if a customer who usually makes small, routine purchases suddenly starts spending large amounts internationally, they can be moved to a "High-Value Customer" segment. As a result, the bank can immediately offer them exclusive credit card perks or investment opportunities, rather than generic promotions that might not be relevant anymore. By delivering more timely and personalised offers, banks can improve customer engagement, satisfaction, and conversion rates.
 
 
-### Business Question 6: How can we predict individual customer preferences and needs for marketing purposes?
+### Business Question 6: How can we predict individual customer preferences and needs for marketing purposes? (by Eugene)
 
-**Data and Analysis**: 
+**Data and Analysis**: We used data on customer demographics and the products they use to build a collaborative filtering recommendation system using k-nearest neighbors, where we recommend items and services to users based on what other similar users also use. 
 
 **Key Insight**: 
 
@@ -73,7 +73,7 @@ Ineffective marketing strategies lead to wasted resources, lower engagement, and
 
 ### Business Question 7: What strategies can we implement to optimize marketing campaigns in real-time?
 
-**Data and Analysis**: 
+**Data and Analysis**: We used the 
 
 **Key Insight**: 
 
@@ -82,11 +82,11 @@ Ineffective marketing strategies lead to wasted resources, lower engagement, and
 
 ### Business Question 8: How can we measure and maximize the return on investment (ROI) for personalized marketing efforts?
 
-**Data and Analysis**: 
+**Data and Analysis**: We first defined the ROI metric based on the Customer Lifetime Value (CLV) for each customer, and then predicted the ROI for the marketing campaign for each of the three channels: Facebook, Twitter and Instagram, using models like Logistic Regression and Decision Tree to predict the ROI for each channel.
 
-**Key Insight**: 
+**Key Insight**: Advertising the marketing campaign through Instagram yielded the largest ROI. It was also found that customers with higher income were more likely to yield a higher CLV and in turn, ROI, suggesting that monthly income is a strong positive predictor of ROI.
 
-**Business Impact**: 
+**Business Impact**: Allocating more resources to advertise on Instagram compared to other platforms, and targeting our ads towards high-income individuals by providing personalized attention to their needs, are integral to increasing marketing efficiency.
 
 
 ### Business Question 9: How can we balance personalization with cost-effectiveness in marketing campaigns?
