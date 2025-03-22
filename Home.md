@@ -116,6 +116,7 @@ Bill amounts were the strongest predictors. Lacking labels, we balanced recall a
 
 
 ## 4) Recommendations
+We can start by developing predictive models to segment customers based on behavior and risk factors, enabling early identification of high-risk customers. Once identified, we can apply personalised retention strategies such as targeted promotions, exclusive offers, and tailored customer support. This approach aims to enhance customer loyalty, reduce churn, and improve long-term engagement and value for the bank.
 
 
 ## 5) Conclusion and Next Steps
