@@ -19,7 +19,7 @@ Ineffective marketing strategies lead to wasted resources, lower engagement, and
 
 ### Business Question 1: How can we segment customers effectively based on their banking behavior and preferences? (by Eugene)
 
-**Data and Analysis**: We used data on customer attributes and their respective propensity to take up credit cards to build a segmentation model using Decision Tree (K-means? for rachel).  Features like income and age were important predictors.
+**Data and Analysis**: We used data on customer attributes and their respective propensity to take up credit cards to build a segmentation model using K means.  Features like income and age were important predictors.
 
 **Key Insight**: Customers with higher income and age tended to take up credit cards on average, indicating that both age and income are strong positive predictors of credit card ownership.
 
