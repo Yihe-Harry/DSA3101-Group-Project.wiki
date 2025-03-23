@@ -35,7 +35,7 @@ Ineffective marketing strategies lead to wasted resources, lower engagement, and
 **Business Impact:** To increase customer engagement, the business should focus on strategies to encourage longer sessions, maintain customer loyalty, and ensure timely follow-ups to keep engagement levels high. This analysis also helps to identify and establish relevant key performance indicators (KPIs) to track customer engagement over time, optimizing resource allocation and minimizing inefficiencies.
 
 
-### Business Question 3: How do customer behaviors vary across different segments? (by Eugene) 
+### Business Question 3: How do customer behaviors vary across different segments? 
 
 **Data and Analysis**: We analyzed customer demographics from k-means clustering to study digital engagement, product usage, and transactions via exploratory data analysis
 
