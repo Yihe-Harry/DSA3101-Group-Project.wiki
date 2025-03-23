@@ -17,7 +17,7 @@ Ineffective marketing strategies lead to wasted resources, lower engagement, and
 
 ## 2) Answers to the 10 Business Questions 
 
-### Business Question 1: How can we segment customers effectively based on their banking behavior and preferences? (by Eugene)
+### Business Question 1: How can we segment customers effectively based on their banking behavior and preferences? 
 
 **Data and Analysis**: We used customer demographic and transactional data to build a segmentation model using K-Means clustering. Features such as income, account balance, loyalty score, and transaction frequency were key inputs. Customers were grouped based on similarities in their banking behavior and preferences.
 
