@@ -55,11 +55,11 @@ Ineffective marketing strategies lead to wasted resources, lower engagement, and
 
 ### Business Question 5: How could real-time segmentation enhance the accuracy of our marketing campaigns?
 
-**Data and Analysis:** Traditional customer segmentation is based on static data, where updates happen periodically, such as every month or quarter. This can lead to outdated targeting, missed opportunities, and inefficient marketing efforts. On the other hand, real-time segmentation continuously updates customer profiles as new transactions, behaviours, and engagement data come in, ensuring more accurate and timely targeting.
+**Data and Analysis:** We used the data and model from Question 1 to understand how customer segmentation can lead to more personalised marketing campaigns, making outreach more targeted and intentional. We stimulated real-time updates in the segmentation process and observed that some customers were reclassified into a different segment.
 
-**Key Insight:** Real-time segmentation dynamically updates customer groups based on their latest behaviour, transactions, and interactions. This allows banks to quickly recognise shifts in customer needs and preferences, which makes their marketing efforts more precise and effective.
+**Key Insight:** By stimulating real-time segmentation, we are able to avoid outdated targeting, missed opportunities, and inefficient marketing efforts. Real-time segmentation dynamically updates customer groups based on their latest behaviour, transactions, and interactions. This allows banks to quickly recognise shifts in customer needs and preferences, which makes their marketing efforts more precise and effective.
 
-**Business Impact:** For example, if a customer who usually makes small, routine purchases suddenly starts spending large amounts internationally, they can be moved to a "High-Value Customer" segment. As a result, the bank can immediately offer them exclusive credit card perks or investment opportunities, rather than generic promotions that might not be relevant anymore. By delivering more timely and personalised offers, banks can improve customer engagement, satisfaction, and conversion rates.
+**Business Impact:** For example, if a customer had a significant pay increment and started making higher monetary transactions, they can be moved to a "High-Value Customer" segment. As a result, the bank can immediately offer them exclusive credit card perks or investment opportunities, rather than generic promotions that might not be relevant anymore. By delivering more timely and personalised offers, banks can improve customer engagement, satisfaction, and conversion rates.
 
 
 ### Business Question 6: How can we predict individual customer preferences and needs for marketing purposes? (by Eugene)
