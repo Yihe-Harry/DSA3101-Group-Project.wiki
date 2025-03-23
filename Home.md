@@ -19,12 +19,23 @@ Ineffective marketing strategies lead to wasted resources, lower engagement, and
 
 ### Business Question 1: How can we segment customers effectively based on their banking behavior and preferences? (by Eugene)
 
-**Data and Analysis**: We used data on customer attributes and their respective propensity to take up credit cards to build a segmentation model using K means.  Features like income and age were important predictors.
+**Data and Analysis**: We used customer demographic and transactional data to build a segmentation model using K-Means clustering. Features such as income, account balance, loyalty score, and transaction frequency were key inputs. Customers were grouped based on similarities in their banking behavior and preferences.
 
-**Key Insight**: Customers with higher income and age tended to take up credit cards on average, indicating that both age and income are strong positive predictors of credit card ownership.
+**Key Insight**: Our analysis revealed five distinct customer segments. For example:
 
-**Business Impact**: Prioritizing the upselling and promotion of credit cards to older individuals with high income can increase ROI for our marketing campaigns.
+High-Value Power Users and Value-Driven Frequent Users were highly active but differed in loyalty and income.
+Affluent Inactives had high income and balances but low engagement.
+Cautious Regulars showed strong loyalty despite moderate transaction volume.
+Budget-Conscious Occasionals had lower loyalty and infrequent activity.
+Notably, transaction behavior, loyalty score, and account activity were stronger indicators of customer type than income or age alone.
 
+**Business Impact**: This segmentation enables targeted marketing strategies:
+
+Prioritize upselling and product bundling to High-Value Power Users.
+Design re-engagement campaigns for Affluent Inactives.
+Offer loyalty incentives to retain Cautious Regulars.
+Create budget-friendly offerings for Budget-Conscious Occasionals.
+By tailoring marketing strategies to each segment’s behavior, the bank can drive higher campaign ROI, boost product uptake, and improve customer satisfaction.
 
 ### Business Question 2: What factors are most strongly correlated with customer engagement in marketing campaigns?
 
