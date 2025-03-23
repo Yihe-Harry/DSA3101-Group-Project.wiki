@@ -69,11 +69,11 @@ Loyalty - Customer retention rate, Churn rate and customer satisfaction are usef
 **Business Impact:** For example, if a customer had a significant pay increment and started making higher monetary transactions, they can be moved to a "High-Value Customer" segment. As a result, the bank can immediately offer them exclusive credit card perks or investment opportunities, rather than generic promotions that might not be relevant anymore. By delivering more timely and personalised offers, banks can improve customer engagement, satisfaction, and conversion rates.
 
 
-### Business Question 6: How can we predict individual customer preferences and needs for marketing purposes? (by Eugene)
+### Business Question 6: How can we predict individual customer preferences and needs for marketing purposes?
 
-**Data and Analysis**: We used data on customer demographics and the products they use to build a collaborative filtering recommendation system using k-nearest neighbors, where we recommend items and services to users based on what other similar users also use. 
+**Data and Analysis**: We utilised the UCI bank marketing data to build our customer behaviour predictive model with _ accuracy and f1 score of _. Our model consist of an ensemble of gradient boosting models for a one vs many approach to predict whether customers will buy bank products like loans and term deposit. ___ are important predictors. 
 
-**Key Insight**: 
+**Key Insight**: This shows that...
 
 **Business Impact**: 
 
