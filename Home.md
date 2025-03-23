@@ -37,11 +37,12 @@ Ineffective marketing strategies lead to wasted resources, lower engagement, and
 
 ### Business Question 3: How do customer behaviors vary across different segments? (by Eugene) 
 
-**Data and Analysis**: We used data on customer demographics like income and age to gain insights on digital engagement and transaction activity using exploratory data analysis.
+**Data and Analysis**: We analyzed customer demographics from k-means clustering to study digital engagement, product usage, and transactions via exploratory data analysis
 
-**Key Insight**: Across all channels, customers of age group 21-29 had the highest engagement compared to all other age groups, and engagement rate generally decreases with age. Customers with higher income also tended to have higher transaction frequency and amount on average.
+**Key Insight**: Cluster 0 makes more frequent, higher-value withdrawals, while Cluster 2 dominates in frequent, higher-value deposits. Across all clusters, mean product ownership is equal for buyers and non-buyers. Cluster 1 buyers show higher CTR across platforms (except Instagram for Cluster 0)
 
-**Business Impact**: Targeting our marketing ads by increasing number of impressions/clicks towards younger customers can increase overall engagement and improve customer retention. 
+**Business Impact**: For Cluster 0, target ads during withdrawals or promote withdrawal-related products. For Cluster 1, boost CTR across social media, noting higher CTR with fewer impressions—reduce ad frequency. For Cluster 2, focus ads during deposits or highlight deposit-related products. For Cluster 3, cut ad volume on all platforms except Instagram.
+
 
 
 ### Business Question 4: What are the key performance indicators (KPIs) for assessing the success of marketing campaigns?
