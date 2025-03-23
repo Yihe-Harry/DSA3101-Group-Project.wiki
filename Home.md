@@ -58,7 +58,7 @@ By tailoring marketing strategies to each segment’s behavior, the bank can dri
 
 ### Business Question 4: What are the key performance indicators (KPIs) for assessing the success of marketing campaigns?
 
-**Data and Analysis**: We researched online to gain insights on how the typical marketing funnel works. We also took reference from the various type of marketing campaigns conducted by companies and how they were assessed.  
+**Data and Analysis**: We researched online to gain insights on how the typical marketing funnel works. We also took reference from the various type of marketing campaigns conducted by companies and how these campaigns are typically assessed. It turns out that customers go through a process known as the customer life cycle whenever they buy a product or service, and marketing funnels detail each step in this process.
 
 **Key Insight**: Not all marketing campaigns should be assessed in the same way, as different marketing campaigns have different objectives. For example, the goal of an Awareness campaign is to capture the attention of people and build brand and product recognition, not necessarily to drive sales directly, as compared to a Conversion campaign where the goal is to get customers to buy a product or service. These campaigns, while related, serve different functions and are targeted at different audiences, thus should be evaluated differently.
 
@@ -67,7 +67,7 @@ Consideration - Customer engagement can be measured by click thru rate, website 
 Conversion - Conversion rate should be weighed against cost metrics such as Customer acquisition cost and cost per acquisition to achieve a balance, such that a high level of conversions are obtained without having to overspend
 Loyalty - Customer retention rate, Churn rate and customer satisfaction are useful KPIs to gauge customer loyalty. Customer lifetime value and Repeat purchase rate are effective cost metrics to look at which can affect spending on other campaign types
 
-**Business Impact**: By breaking down marketing campaigns into the 4 different types, and assessing different aspects of each of these 4 types, we can narrow down the cause behind why a campaign is unsuccessful. This reduces guesswork and allow us to more efficiently allocate our resources for marketing campaigns. We reduce spending in unneccessary areas and direct our spending towards areas which produce greater returns.
+**Business Impact**: By breaking down marketing campaigns into the 4 different types, and assessing different aspects of each of these 4 types, we can narrow down the cause behind why a campaign is unsuccessful. This reduces guesswork and allow us to more efficiently allocate our resources for marketing campaigns. We reduce spending in unnecessary areas and direct our spending towards areas which produce greater returns.
 
 
 
@@ -136,6 +136,7 @@ Bill amounts were the strongest predictors. Lacking labels, we balanced recall a
 
 ## 3) Insights and Business Impact
 By proactively identifying customers at risk of churning, the bank can implement personalised retention strategies. This approach not only helps minimise customer attrition but also lowers acquisition costs. Enhancing customer satisfaction through tailored engagement also strengthens loyalty, boosts lifetime value, and builds a sustainable competitive advantage.
+When it comes to evaluating whether or not a marketing campaign was successful, it is important to keep in mind the objective of the marketing campaign. Different marketing campaigns have different goals, whether it be improving brand recognition and visibility or getting customers to buy a product. As such, we should not use a one-size-fits-all approach, but rather adapt our evaluation KPIs accordingly. By doing so, we are able to pinpoint areas of weaknesses with our marketing strategies, and be able to more efficiently utilise the resources allocated towards marketing, ultimately helping the bank to cut unnecessary costs and increase ROI and profitability.
 
 
 ## 4) Recommendations
