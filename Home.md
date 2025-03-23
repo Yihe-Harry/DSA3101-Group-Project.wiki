@@ -95,11 +95,11 @@ Conversely, we define a lower engagement threshold (e.g. 2% CTR). Similarly, whe
 
 ### Business Question 9: How can we balance personalization with cost-effectiveness in marketing campaigns?
 
-**Data and Analysis**: 
+**Data and Analysis**: We developed a predictive and optimisation framework using customer demographics, recent transaction history, and current economic indicators. Models predicted response probability, optimal personalisation level, and expected ROI, while a budget-constrained optimisation algorithm ensured cost-effective marketing spend.
 
-**Key Insight**: 
+**Key Insight**: Personalisation boosts response rates, but its cost-effectiveness varies by customer. A data-driven approach optimally allocates personalisation efforts and resources, preventing overspending on low-response customers.
 
-**Business Impact**: 
+**Business Impact**: Banks can maximise engagement while controlling costs by adjusting personalisation levels dynamically based on response likelihood, using optimisation algorithms to allocate budget effectively and managing customer fatigue and regulatory constraints through controlled engagement. This strategy enhances campaign ROI, customer satisfaction, and marketing efficiency, ensuring personalisation remains profitable.
 
 
 ### Business Question 10: How can we use machine learning to predict and mitigate customer churn?
