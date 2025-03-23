@@ -58,7 +58,7 @@ By tailoring marketing strategies to each segment’s behavior, the bank can dri
 
 ### Business Question 4: What are the key performance indicators (KPIs) for assessing the success of marketing campaigns?
 
-**Data and Analysis**: We researched online to gain insights on how the typical marketing funnel works. We also took reference from the various type of marketing campaigns conducted by companies and how these campaigns are typically assessed. It turns out that customers go through a process known as the customer life cycle whenever they buy a product or service, and marketing funnels detail each step in this process.
+**Data and Analysis**: We researched online to gain insights on how the marketing funnel works. We also took reference from the various type of marketing campaigns conducted by companies and how these campaigns are typically assessed. It turns out that customers go through a process known as the customer life cycle whenever they buy a product or service, and the marketing funnel replicates this on a bigger scale.
 
 **Key Insight**: Not all marketing campaigns should be assessed in the same way, as different marketing campaigns have different objectives. For example, the goal of an Awareness campaign is to capture the attention of people and build brand and product recognition, not necessarily to drive sales directly, as compared to a Conversion campaign where the goal is to get customers to buy a product or service. These campaigns, while related, serve different functions and are targeted at different audiences, thus should be evaluated differently.
 
