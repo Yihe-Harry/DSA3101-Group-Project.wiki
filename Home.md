@@ -46,11 +46,17 @@ Ineffective marketing strategies lead to wasted resources, lower engagement, and
 
 ### Business Question 4: What are the key performance indicators (KPIs) for assessing the success of marketing campaigns?
 
-**Data and Analysis**: 
+**Data and Analysis**: We researched online to gain insights on how the typical marketing funnel works. We also took reference from the various type of marketing campaigns conducted by companies and how they were assessed.  
 
-**Key Insight**: 
+**Key Insight**: Not all marketing campaigns should be assessed in the same way, as different marketing campaigns have different objectives. For example, the goal of an Awareness campaign is to capture the attention of people and build brand and product recognition, not necessarily to drive sales directly, as compared to a Conversion campaign where the goal is to get customers to buy a product or service. These campaigns, while related, serve different functions and are targeted at different audiences, thus should be evaluated differently.
 
-**Business Impact**: 
+Awareness - Reach can be assessed with traffic metrics such as impressions and website traffic, while brand and product recognition could be assessed by branded search volume as well as social media mentions
+Consideration - Customer engagement can be measured by click thru rate, website engagement and conversion rate, while ROI can be measured via cost per lead
+Conversion - Conversion rate should be weighed against cost metrics such as Customer acquisition cost and cost per acquisition to achieve a balance, such that a high level of conversions are obtained without having to overspend
+Loyalty - Customer retention rate, Churn rate and customer satisfaction are useful KPIs to gauge customer loyalty. Customer lifetime value and Repeat purchase rate are effective cost metrics to look at which can affect spending on other campaign types
+
+**Business Impact**: By breaking down marketing campaigns into the 4 different types, and assessing different aspects of each of these 4 types, we can narrow down the cause behind why a campaign is unsuccessful. This reduces guesswork and allow us to more efficiently allocate our resources for marketing campaigns. We reduce spending in unneccessary areas and direct our spending towards areas which produce greater returns.
+
 
 
 ### Business Question 5: How could real-time segmentation enhance the accuracy of our marketing campaigns?
