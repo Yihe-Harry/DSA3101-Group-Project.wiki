@@ -39,7 +39,7 @@ By tailoring marketing strategies to each segment’s behavior, the bank can dri
 
 ### Business Question 2: What factors are most strongly correlated with customer engagement in marketing campaigns?
 
-**Data and Analysis:** We analyzed historical data on customer interactions with marketing campaigns, including email open rates, click-through rates, and social media engagement. Statistical methods such as correlations and logistic regression were used to identify the strongest predictors of engagement.
+**Data and Analysis:** We analysed historical data on customer interactions with marketing campaigns, including email open rates, click-through rates, and social media engagement. Statistical methods such as correlations and logistic regression were used to identify the strongest predictors of engagement.
 
 **Key Insight:** Session duration, previous loyalty (poutcome), and the time since the last contact (pdays) were found to strongly correlate with customer engagement. Customers who had longer session durations, a history of loyalty, and more recent interactions were more likely to engage with marketing campaigns.
 
@@ -48,7 +48,7 @@ By tailoring marketing strategies to each segment’s behavior, the bank can dri
 
 ### Business Question 3: How do customer behaviors vary across different segments? 
 
-**Data and Analysis**: We analyzed customer demographics from k-means clustering to study digital engagement, product usage, and transactions via exploratory data analysis
+**Data and Analysis**: We analysed customer demographics from k-means clustering to study digital engagement, product usage, and transactions via exploratory data analysis
 
 **Key Insight**: Cluster 0 makes more frequent, higher-value withdrawals, while Cluster 2 dominates in frequent, higher-value deposits. Across all clusters, mean product ownership is equal for buyers and non-buyers. Cluster 1 buyers show higher CTR across platforms (except Instagram for Cluster 0)
 
@@ -97,16 +97,16 @@ Conversely, we define a lower engagement threshold (e.g. 2% CTR). Similarly, whe
 **Business Impact**: This ensures that we maximize customer engagement, optimizing customer retention.
 
 
-### Business Question 8: How can we measure and maximize the return on investment (ROI) for personalized marketing efforts?
+### Business Question 8: How can we measure and maximize the return on investment (ROI) for personalised marketing efforts?
 
 **Data and Analysis**: We first defined the ROI metric based on the Customer Lifetime Value (CLV) for each customer, and then predicted the ROI for the marketing campaign for each of the three channels: Facebook, Twitter and Instagram, using models like Logistic Regression and Decision Tree to predict the ROI for each channel.
 
 **Key Insight**: Advertising the marketing campaign through Instagram yielded the largest ROI. It was also found that customers with higher income were more likely to yield a higher CLV and in turn, ROI, suggesting that monthly income is a strong positive predictor of ROI.
 
-**Business Impact**: Allocating more resources to advertise on Instagram compared to other platforms, and targeting our ads towards high-income individuals by providing personalized attention to their needs, are integral to increasing marketing efficiency.
+**Business Impact**: Allocating more resources to advertise on Instagram compared to other platforms, and targeting our ads towards high-income individuals by providing personalised attention to their needs, are integral to increasing marketing efficiency.
 
 
-### Business Question 9: How can we balance personalization with cost-effectiveness in marketing campaigns?
+### Business Question 9: How can we balance personalisation with cost-effectiveness in marketing campaigns?
 
 **Data and Analysis**: We developed a predictive and optimisation framework using customer demographics, recent transaction history, and current economic indicators. Models predicted response probability, optimal personalisation level, and expected ROI, while a budget-constrained optimisation algorithm ensured cost-effective marketing spend.
 
@@ -143,5 +143,9 @@ Additionally, continuous KPI analysis will help identify underperforming areas, 
 
 
 ## 5) Conclusion and Next Steps
+
+By leveraging AI-driven personalised marketing, the bank can enhance customer retention, improve engagement, and optimise marketing spend. Identifying at-risk customers early and tailoring retention strategies boosts loyalty and profitability, while refining KPIs ensures more effective campaign evaluations and resource allocation.
+
+Moving forward, integrating real-time predictive models will enable proactive engagement by responding to customer behaviour as they happen. Additionally, conducting rigorous impact assessments of personalised campaigns will provide data-driven validation of their effectiveness, ensuring continuous optimisation. Developing a cost-effective AI model that balances performance with scalability will be essential for long-term success. By continuously refining strategies based on real-time data, customer feedback, and performance metrics, the bank can drive higher customer satisfaction, maximise return on investment, and maintain a strong competitive edge in the evolving financial landscape.
 
 
