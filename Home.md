@@ -90,7 +90,7 @@ Conversely, we define a lower engagement threshold (e.g. 2% CTR). Similarly, if 
 
 ### Business Question 8: How can we measure and maximise the ROI for personalised marketing efforts?
 
-**Data and Analysis**: We first defined the ROI metric based on the Customer Lifetime Value (CLV) for each customer, and then predicted the ROI for the marketing campaign for each of the three channels: Facebook, Twitter and Instagram, using models like Logistic Regression and Decision Tree to predict the ROI for each channel.
+**Data and Analysis**: We first defined the ROI metric based on the Customer Lifetime Value (CLV) for each customer, and then predicted the ROI for the marketing campaign for each of the three channels: Facebook, Twitter and Instagram, using models like Linear Regression and Decision Tree to predict the ROI for each channel.
 
 **Key Insight**: Advertising the marketing campaign through Instagram yielded the largest ROI. It was also found that customers with higher income were more likely to yield a higher CLV and in turn, ROI, suggesting that monthly income is a strong positive predictor of ROI.
 
