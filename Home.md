@@ -62,7 +62,7 @@ Ineffective marketing strategies lead to wasted resources, lower engagement, and
 
 **Data and Analysis:** Building on our K-Means segmentation (K=4) from Question 1, we incorporated real-time updates to observe how customer behaviours shift dynamically. By simulating real-time updates, we identified instances where customers moved between segments due to changes in their financial activity.
 
-**Key Insight:** This allows us to refine our customer targeting by dynamically updating segments based on the latest transactions, spending behaviour, and engagement levels. Thus preventing outdated marketing efforts, ensuring that outreach remains relevant, and helps identify shifts in customer needs sooner. For instance, a Value-Driven Frequent User who begins transacting more frequently could be reclassified as a High-Value Power User, prompting a shift in marketing strategy.
+**Key Insight:** This allows us to refine our customer targeting by dynamically updating segments based on the latest transactions, spending behaviour, and engagement levels. It thus prevents outdated marketing efforts, ensures that outreach remains relevant, and helps identify shifts in customer needs sooner. For instance, a Value-Driven Frequent User who begins transacting more frequently could be reclassified as a High-Value Power User, prompting a shift in marketing strategy.
 
 **Business Impact:** Real-time segmentation ensures that marketing campaigns remain precise, timely, and responsive to customer needs, ultimately leading to improved engagement, higher conversion rates, and stronger customer relationships.
 
