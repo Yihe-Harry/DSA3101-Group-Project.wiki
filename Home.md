@@ -69,11 +69,11 @@ Ineffective marketing strategies lead to wasted resources, lower engagement, and
 
 ### Business Question 6: How can we predict individual customer preferences and needs for marketing purposes?
 
-**Data and Analysis**: We utilised the UCI bank marketing data to build our customer behaviour predictive model with _ accuracy and f1 score of _. Our model consist of an ensemble of gradient boosting models for a one vs many approach to predict whether customers will buy bank products like loans and term deposit. ___ are important predictors. 
+**Data and Analysis**: We utilised the UCI bank marketing data to build our customer behaviour predictive model with _ accuracy and area under precision-recall curve of _. Our model consist of an ensemble of gradient boosting models for a one vs many approach to predict whether customers will buy bank products like loans and term deposit. The important predictors  include days from last contact and month of last for all models and, job type, balance and marital status for models of specific types of bank products.
 
-**Key Insight**: This shows that...
+**Key Insight**: This shows that the recency of customer interactions and seasonal trends strongly influence purchasing behavior, while customer profile factors like financial stability and marital status affect preferences for specific bank products.
 
-**Business Impact**: By predicting customer preferences, the bank can personalise marketing efforts, increasing the likelihood of conversions. Targeted offers for high-probability buyers enhance engagement and reduce marketing costs. Additionally, proactive recommendations improve customer satisfaction by aligning with their preferences. This data-driven approach boosts product adoption, customer retention, and overall campaign ROI. 
+**Business Impact**: Thus, we suggest the bank to personalise marketing efforts according to the preferred interaction details to the preferred demographics for each bank product. This data-driven approach boosts product adoption, customer retention, and overall campaign ROI.
 
 
 ### Business Question 7: What strategies can we implement to optimise marketing campaigns in real-time?
