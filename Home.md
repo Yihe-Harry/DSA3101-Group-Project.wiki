@@ -78,14 +78,13 @@ Ineffective marketing strategies lead to wasted resources, lower engagement, and
 
 **Data and Analysis**: We used data on the number of clicks and impressions for each customer to build an engagement profile. 
 
-The algorithm is as follows: We first define an upper engagement threshold (e.g. 10% CTR). Then, when customer data is retrieved every interval, if the updated CTR of a customer exceeds the engagement threshold, we send an ad which features a similar product to that customer on the platform that he/she uses the most, determined by the number of impressions on each platform. The higher the CTR, the more ads regarding similar products we will send.
+The algorithm is as follows: We first define an upper engagement threshold (e.g. 10% CTR). Then, when customer data is retrieved every interval, if the updated CTR of a customer exceeds the engagement threshold, we send ads featuring similar products to that customer. d The higher the CTR, the more ads regarding similar products we will send.
 
-Conversely, we define a lower engagement threshold (e.g. 2% CTR). Similarly, when customer data is retrieved every interval, if the updated CTR of a customer falls below the engagement threshold, we stop sending ads regarding the previously advertised product. 
+Conversely, we define a lower engagement threshold (e.g. 2% CTR). Similarly, if the updated CTR of a customer falls below the engagement threshold, we stop sending ads regarding the previously advertised product. 
 
-**Key Insight**: Since a high CTR on ads featuring a specific product indicates high interest, it is reasonable to assume that the customer will like similar products.
+**Key Insight**: Since a high CTR on ads featuring a specific product indicates high interest, we assume that the customer will like similar products.
 
 **Business Impact**: This ensures that we maximise customer engagement, optimising customer retention.
-
 
 ### Business Question 8: How can we measure and maximise the ROI for personalised marketing efforts?
 
