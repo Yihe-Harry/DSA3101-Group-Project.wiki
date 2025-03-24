@@ -20,7 +20,7 @@ Ineffective marketing strategies lead to wasted resources, lower engagement, and
 
 **Key Insight**: Four customer segments emerged:
 
-* High-Value Power Users** – low to mid income, lower balances, high loyalty, frequent transactions.
+* High-Value Power Users – low to mid income, lower balances, high loyalty, frequent transactions.
 * Value-Driven Frequent Users – low to mid income, good balances, low loyalty, low activity.
 * Affluent Inactives** – high income, low loyalty, infrequent transactions.
 * Budget-Conscious Occasionals – high income and balances, high loyalty, low transaction volume.
