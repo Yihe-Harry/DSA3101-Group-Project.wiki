@@ -16,6 +16,8 @@ Ineffective marketing strategies lead to wasted resources, lower engagement, and
 
 ## 2) Answers to the 10 Business Questions 
 
+### Business Question 1: How can we segment customers effectively based on their banking behavior and preferences?
+
 **Data and Analysis**: We applied K-Means clustering (K=4) on customer demographics and transactional data. Key features included income, account balance, loyalty score, and transaction frequency.
 
 **Key Insight**: Four customer segments emerged:
