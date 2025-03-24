@@ -84,9 +84,9 @@ The algorithm is as follows: We first define an upper engagement threshold (e.g.
 
 Conversely, we define a lower engagement threshold (e.g. 2% CTR). Similarly, if the updated CTR of a customer falls below the engagement threshold, we stop sending ads regarding the previously advertised product. 
 
-**Key Insight**: Since a high CTR on ads featuring a specific product indicates high interest, we assume that the customer will like similar products.
+**Key Insight**: Since a high CTR on ads featuring a specific product indicates high interest, the customer will likely be interested similar products, allowing us to pinpoint personalized interest for each customer.
 
-**Business Impact**: This ensures that we maximise customer engagement, optimising customer retention.
+**Business Impact**: Tailoring our ads according to each customer's interest ensures that we maximise customer engagement, optimising customer retention.
 
 ### Business Question 8: How can we measure and maximise the ROI for personalised marketing efforts?
 
