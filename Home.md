@@ -19,27 +19,22 @@ Ineffective marketing strategies lead to wasted resources, lower engagement, and
 
 ### Business Question 1: How can we segment customers effectively based on their banking behaviour and preferences? 
 
-**Data and Analysis**: We used customer demographics and transactional data to build a segmentation model using K-Means clustering. Features such as income, account balance, loyalty score, and transaction frequency were key inputs. Customers were grouped based on similarities in their banking behaviour and preferences.
+**Data and Analysis**: We used customer demographics and transactional data to develop a segmentation model using K-Means clustering. Key features included income, account balance, loyalty score, and transaction frequency. Customers were grouped based on similarities in banking behavior and preferences.
 
-**Key Insight**: Our analysis revealed five distinct customer segments. For example:
+**Key Insight**: Our analysis revealed five distinct customer segments:
 
-1. High-Value Power Users and Value-Driven Frequent Users were highly active but differed in loyalty and income.
-2. Affluent Inactives had high income and balances but low engagement.
-3. Cautious Regulars showed strong loyalty despite moderate transaction volume.
-4. Budget-Conscious Occasionals had lower loyalty and infrequent activity.
-5. Notably, transaction behaviour, loyalty score, and account activity were stronger indicators of customer type than income or age alone.
+1. High-Value Power Users and Value-Driven Frequent Users — both highly active but differing in loyalty and income.
+2. Affluent Inactives — high-income customers with low engagement.
+3. Cautious Regulars — moderate transaction volume but strong loyalty.
+4. Budget-Conscious Occasionals — lower loyalty and infrequent activity.
 
-**Business Impact**: This segmentation enables targeted marketing strategies:
+Transaction behaviour, loyalty, and account activity were stronger predictors of customer type than income or age.
 
-1. Prioritise upselling and product bundling to High-Value Power Users.
-2. Design re-engagement campaigns for Affluent Inactives.
-3. Offer loyalty incentives to retain Cautious Regulars.
-4. Create budget-friendly offerings for Budget-Conscious Occasionals.
-5. By tailoring marketing strategies to each segment’s behaviour, the bank can drive higher campaign ROI, boost product uptake, and improve customer satisfaction.
+**Business Impact**: This segmentation enables targeted marketing: upselling to High-Value Power Users, re-engagement for Affluent Inactives, loyalty incentives for Cautious Regulars, and budget-friendly offers for Budget-Conscious Occasionals. Aligning marketing with customer behavior improves ROI, product adoption, and satisfaction.
 
 ### Business Question 2: What factors are most strongly correlated with customer engagement in marketing campaigns?
 
-**Data and Analysis:** We analysed historical data on customer interactions with marketing campaigns, including email open rates, Click-Through Rates (CRT), and social media engagement. Statistical methods such as correlations and logistic regression were used to identify the strongest predictors of engagement.
+**Data and Analysis:** We analysed historical data on customer interactions with marketing campaigns, including email open rates, Click-Through Rates (CTR), and social media engagement. Statistical methods such as correlations and logistic regression were used to identify the strongest predictors of engagement.
 
 **Key Insight:** Session duration, previous loyalty (poutcome), and the time since the last contact (pdays) were found to strongly correlate with customer engagement. Customers with longer session durations, a history of loyalty, and more recent interactions were more likely to engage with marketing campaigns.
 
