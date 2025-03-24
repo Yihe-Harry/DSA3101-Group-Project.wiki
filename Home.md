@@ -90,11 +90,11 @@ Conversely, we define a lower engagement threshold (e.g. 2% CTR). Similarly, if 
 
 ### Business Question 8: How can we measure and maximise the ROI for personalised marketing efforts?
 
-**Data and Analysis**: We first defined the ROI metric based on the Customer Lifetime Value (CLV) for each customer, and then predicted the ROI for the marketing campaign for each of the three channels: Facebook, Twitter and Instagram, using models like Linear Regression and Decision Tree to predict the ROI for each channel.
+**Data and Analysis**: We used feature engineering methods to derive new metrics like Cost Per Click (CPC), Click-Through Rate (CTR) and various seasonality factors in the campaign metrics dataset, and the features are used in building an XGBoost model to predict our ROI. For comparison, we plotted the importance of the features, with CPC, CTR, and Campaign Type scoring the highest.
 
-**Key Insight**: Advertising the marketing campaign through Instagram yielded the largest ROI. It was also found that customers with higher income were more likely to yield a higher CLV and in turn, ROI, suggesting that monthly income is a strong positive predictor of ROI.
+**Key Insight**: With Cost Per Click (CPC) attaining the highest importance score and by quite a considerable margin, this suggests that CPC is highly important in determining the ROI of a particular campaign. Conversely, seasonal factors like holidays and weekends generated minimal impact on ROI predictability.
 
-**Business Impact**: Allocating more resources to advertise on Instagram compared to other platforms, and targeting our ads towards high-income individuals by providing personalised attention to their needs, are integral to increasing marketing efficiency.
+**Business Impact**: Marketing campaigns should incorporate an encaptivating hook to draw more clicks on their advertisements and conduct them via affordable campaign types (e.g. social media, influencers) to boost cost-effectiveness. Timing the campaign should not matter as much, instead, aim for attractive campaigns that drive traffic on a daily basis.
 
 
 ### Business Question 9: How can we balance personalisation with cost-effectiveness in marketing campaigns?
