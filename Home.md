@@ -1,6 +1,5 @@
 # DSA3101 Group 13 Project Wiki
 
-
 ## 1) Project Overview
 
 **Objective:**
@@ -76,7 +75,7 @@ Transaction behaviour, loyalty, and account activity were stronger predictors of
 
 **Key Insight**: This shows that...
 
-**Business Impact**: 
+**Business Impact**: By predicting customer preferences, the bank can personalise marketing efforts, increasing the likelihood of conversions. Targeted offers for high-probability buyers enhance engagement and reduce marketing costs. Additionally, proactive recommendations improve customer satisfaction by aligning with their preferences. This data-driven approach boosts product adoption, customer retention, and overall campaign ROI. 
 
 
 ### Business Question 7: What strategies can we implement to optimise marketing campaigns in real-time?
