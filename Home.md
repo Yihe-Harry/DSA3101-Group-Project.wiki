@@ -16,20 +16,16 @@ Ineffective marketing strategies lead to wasted resources, lower engagement, and
 
 ## 2) Answers to the 10 Business Questions 
 
-### Business Question 1: How can we segment customers effectively based on their banking behaviour and preferences? 
+**Data and Analysis**: We applied K-Means clustering (K=4) on customer demographics and transactional data. Key features included income, account balance, loyalty score, and transaction frequency.
 
-**Data and Analysis**: We used customer demographics and transactional data to develop a segmentation model using K-Means clustering. Key features included income, account balance, loyalty score, and transaction frequency. Customers were grouped based on similarities in banking behavior and preferences.
+**Key Insight**: Four customer segments emerged:
 
-**Key Insight**: Our analysis revealed five distinct customer segments:
+High-Value Power Users – low to mid income, lower balances, high loyalty, frequent transactions.
+Value-Driven Frequent Users – low to mid income, good balances, low loyalty, low activity.
+Affluent Inactives – high income, low loyalty, infrequent transactions.
+Budget-Conscious Occasionals – high income and balances, high loyalty, low transaction volume.
 
-1. High-Value Power Users and Value-Driven Frequent Users — both highly active but differing in loyalty and income.
-2. Affluent Inactives — high-income customers with low engagement.
-3. Cautious Regulars — moderate transaction volume but strong loyalty.
-4. Budget-Conscious Occasionals — lower loyalty and infrequent activity.
-
-Transaction behaviour, loyalty, and account activity were stronger predictors of customer type than income or age.
-
-**Business Impact**: This segmentation enables targeted marketing: upselling to High-Value Power Users, re-engagement for Affluent Inactives, loyalty incentives for Cautious Regulars, and budget-friendly offers for Budget-Conscious Occasionals. Aligning marketing with customer behavior improves ROI, product adoption, and satisfaction.
+**Business Impact**: This segmentation enables targeted strategies: upsell to Power Users, re-engage Affluent Inactives, build loyalty with Frequent Users, and provide incentives to Occasionals. Tailoring outreach by customer behavior improves ROI, satisfaction, and engagement.
 
 ### Business Question 2: What factors are most strongly correlated with customer engagement in marketing campaigns?
 
