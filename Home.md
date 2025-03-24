@@ -60,11 +60,11 @@ Ineffective marketing strategies lead to wasted resources, lower engagement, and
 
 ### Business Question 5: How could real-time segmentation enhance the accuracy of our marketing campaigns?
 
-**Data and Analysis:** We used the data and model from Question 1 to understand how customer segmentation can lead to more personalised marketing campaigns, making outreach more targeted and intentional. We stimulated real-time updates in the segmentation process and observed that some customers were reclassified into a different segment.
+**Data and Analysis:** Building on our K-Means segmentation (K=4) from Question 1, we incorporated real-time updates to observe how customer behaviours shift dynamically. By simulating real-time updates, we identified instances where customers moved between segments due to changes in their financial activity.
 
-**Key Insight:** By stimulating real-time segmentation, we are able to avoid outdated targeting, missed opportunities, and inefficient marketing efforts. Real-time segmentation dynamically updates customer groups based on their latest behaviour, transactions, and interactions. This allows banks to quickly recognise shifts in customer needs and preferences, which makes their marketing efforts more precise and effective.
+**Key Insight:** This allows us to refine our customer targeting by dynamically updating segments based on the latest transactions, spending behaviour, and engagement levels. Thus preventing outdated marketing efforts, ensuring that outreach remains relevant, and helps identify shifts in customer needs sooner. For instance, a Value-Driven Frequent User who begins transacting more frequently could be reclassified as a High-Value Power User, prompting a shift in marketing strategy.
 
-**Business Impact:** For example, if a customer had a significant pay increment and started making higher monetary transactions, they can be moved to a "High-Value Customer" segment. As a result, the bank can immediately offer them exclusive credit card perks or investment opportunities, rather than outdated promotions that might not be relevant anymore. By delivering more timely and personalised offers, banks can improve customer engagement, satisfaction, and conversion rates.
+**Business Impact:** Real-time segmentation ensures that marketing campaigns remain precise, timely, and responsive to customer needs, ultimately leading to improved engagement, higher conversion rates, and stronger customer relationships.
 
 
 ### Business Question 6: How can we predict individual customer preferences and needs for marketing purposes?
