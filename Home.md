@@ -93,14 +93,13 @@ Ineffective marketing strategies lead to wasted resources, lower engagement, and
 
 
 
-### Business Question 8: How can we measure and maximise the ROI for personalised marketing efforts? (135)
+### Business Question 8: How can we measure and maximise the ROI for personalised marketing efforts? (138)
 
-**Data and Analysis**: We used feature engineering to derive new metrics like Cost Per Click (CPC), CTR and various seasonality factors in the campaign metrics dataset to build a XGBoost model for ROI prediction. For comparison, we plotted the importance of the features, with CPC scoring the highest.
+**Data and Analysis**: We used feature engineering to derive new metrics and various seasonality factors in the campaign metrics dataset to build a XGBoost model for ROI prediction. For comparison, we plotted the importance of the features, with Cost Per Click (CPC) scoring the highest.
 
 **Key Insight**: With CPC attaining the highest importance score and by quite a considerable margin, this suggests that CPC is highly important in determining the ROI of a particular campaign. Conversely, seasonal factors like holidays and weekends generated minimal impact on ROI predictability.
 
-**Business Impact**: Marketing campaigns should incorporate encaptivating hooks to draw clicks and conduct them via affordable campaign types (e.g. email, influencers) to boost cost-effectiveness. Seasonality should not matter as much, instead, aim for attractive campaigns that drive traffic daily.
-
+**Business Impact**: Marketing campaigns should incorporate hooks (e.g. highlighting rewarding cashback programmes for cards) to draw clicks and be conducted via affordable campaign types (e.g. email, influencers). Seasonality is unimportant, hence, bank marketing teams should aim for attractive campaigns that can drive traffic daily.
 
 ### Business Question 9: How can we balance personalisation with cost-effectiveness in marketing campaigns? (125)
 
