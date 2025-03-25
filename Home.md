@@ -33,7 +33,7 @@ Ineffective marketing strategies lead to wasted resources, lower engagement, and
 
 
 
-### Business Question 2: What factors are most strongly correlated with customer engagement in marketing campaigns? (149)
+### Business Question 2: What factors are most strongly correlated with customer engagement in marketing campaigns? (139)
 
 **Data and Analysis:** We analysed historical data on customer interactions with marketing campaigns, including email open rates, Click-Through Rates (CTR), and social media engagement. Statistical methods such as correlations and logistic regression were used to identify the strongest predictors of engagement.
 
@@ -53,13 +53,13 @@ Ineffective marketing strategies lead to wasted resources, lower engagement, and
 
 
 
-### Business Question 4: What are the KPIs for assessing the success of marketing campaigns? (160)
+### Business Question 4: What are the KPIs for assessing the success of marketing campaigns? (140)
 
-**Data and Analysis**: We researched online to understand how the marketing funnel works. We also took reference from the various types of marketing campaigns conducted by companies and how these campaigns are typically assessed. 
+**Data and Analysis**: We conducted researched to understand marketing funneling, taking reference from the various types of marketing campaigns conducted by companies and how these campaigns are typically assessed. 
 
 **Key Insight**: Different marketing campaigns have different objectives and should be assessed accordingly. For example, an awareness campaign is to capture people's attention and build brand and product recognition, not necessarily to drive sales directly, compared to a conversion campaign which focuses on getting customers to buy a product or service. 
 
-**Business Impact**: By breaking down marketing campaigns into 4 different types, and assessing different aspects of each of these 4 types, we can narrow down the cause behind why a campaign is unsuccessful. This reduces guesswork and allows us to more efficiently allocate our resources for marketing campaigns, reducing spending in unnecessary areas and focusing on areas which produce greater returns.
+**Business Impact**: By breaking down marketing campaigns into 4 different types, and assessing different aspects of each type, we can narrow down the cause of a campaign's failure. This reduces guesswork and allows us to efficiently allocate our resources for marketing campaigns, reducing spending in unnecessary areas and focusing on areas which produce greater returns.
 
 
 
@@ -73,9 +73,9 @@ Ineffective marketing strategies lead to wasted resources, lower engagement, and
 
 
 
-### Business Question 6: How can we predict individual customer preferences and needs for marketing purposes? (157)
+### Business Question 6: How can we predict individual customer preferences and needs for marketing purposes? (140)
 
-**Data and Analysis**: We utilised the UCI bank marketing data to build our customer behaviour predictive model. Our model consists of an ensemble of gradient boosting models for a one vs many approach to predict whether customers will buy bank products like loans and term deposits. Important features include days from last contact and month of last for all models and, job type, balance and marital status for models of specific types of bank products.
+**Data and Analysis**: We utilised the UCI bank marketing data to build our customer behaviour predictive model. Our model consists of an ensemble of gradient boosting models for a one vs many approach to predict whether customers will buy bank products like loans and term deposits. Important features included days from the last contact, while features like employment and marital status were specific for different bank products' models.
 
 **Key Insight**: This shows that the recency of customer interactions and seasonal trends strongly influence purchasing behaviour, while customer profile factors like financial stability and marital status affect preferences for specific bank products.
 
