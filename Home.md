@@ -69,7 +69,7 @@ Ineffective marketing strategies lead to wasted resources, lower engagement, hen
 
 **Key Insight:** This allows us to refine our customer targeting by dynamically updating segments based on the latest transactions, spending behaviour, and engagement levels. It thus prevents outdated marketing efforts, ensures that outreach remains relevant, and helps identify shifts in customer needs sooner. For instance, a Value-Driven Frequent User who begins transacting more frequently could be reclassified as a High-Value Power User, prompting a change in marketing strategy.
 
-**Business Impact:** Real-time segmentation ensures that marketing campaigns remain precise, timely, and responsive to customer needs, leading to improved engagement, higher conversion rates, and stronger customer relationships.
+**Business Impact:** Real-time segmentation ensures that marketing campaigns remain responsive to customer needs, leading higher conversion rates and stronger customer relationships. Bank marketers need to closely track each customer segment, and predict how bank products or real-life events influence customer behavior.
 
 
 
