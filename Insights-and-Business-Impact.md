@@ -1,0 +1,5 @@
+## Insights and Business Impact
+
+By proactively identifying customers at risk of churning, the bank can implement personalised retention strategies. This approach not only helps minimise customer attrition but also lowers acquisition costs. Enhancing customer satisfaction through tailored engagement strengthens loyalty, boosts lifetime value, and builds a sustainable competitive advantage.
+
+When evaluating a marketing campaign's success, it is important to keep in mind the objective of the marketing campaign. Different marketing campaigns have different goals, such as improving brand recognition and awareness or getting customers to buy a product. As such, we should avoid a one-size-fits-all approach but rather adapt our evaluation KPIs accordingly. By doing so, we can pinpoint areas of improvement with our marketing strategies, and be able to more efficiently utilise the resources allocated towards marketing, ultimately helping the bank cut unnecessary costs and increase ROI and profitability.
