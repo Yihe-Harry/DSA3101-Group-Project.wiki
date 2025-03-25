@@ -1,4 +1,4 @@
-## Insights and Business Impact
+
 
 By proactively identifying customers at risk of churning, the bank can implement personalised retention strategies. This approach not only helps minimise customer attrition but also lowers acquisition costs. Enhancing customer satisfaction through tailored engagement strengthens loyalty, boosts lifetime value, and builds a sustainable competitive advantage.
 
