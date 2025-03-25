@@ -1,6 +1,6 @@
 # DSA3101 Group 13 Project Wiki
 
-## 1) Project Overview (224)
+## 1) Project Overview
 
 **Objective:**
 This project aims to develop an Artificial Intelligence (AI)-driven system using Machine Learning (ML) techniques to create personalised marketing campaigns for a bank. By leveraging customer data, the system seeks to enhance engagement, boost conversion rates, and optimise marketing resource allocation, improving the bank’s overall marketing Return on Investment (ROI).
@@ -18,7 +18,7 @@ Ineffective marketing strategies lead to wasted resources, lower engagement, hen
 
 ## 2) Answers to the 10 Business Questions 
 
-### Business Question 1: How can we segment customers effectively based on their banking behaviour and preferences? (136)
+### Business Question 1: How can we segment customers effectively based on their banking behaviour and preferences?
 
 **Data and Analysis**: We applied K-Means clustering (K=4) on customer demographics and transactional data. Key features included income, account balance, loyalty score, and transaction frequency.
 
@@ -33,7 +33,7 @@ Ineffective marketing strategies lead to wasted resources, lower engagement, hen
 
 
 
-### Business Question 2: What factors are most strongly correlated with customer engagement in marketing campaigns? (139)
+### Business Question 2: What factors are most strongly correlated with customer engagement in marketing campaigns?
 
 **Data and Analysis:** We analysed historical data on customer interactions with marketing campaigns, including email open rates, Click-Through Rates (CTR), and social media engagement. Statistical methods such as correlations and logistic regression were used to identify the strongest predictors of engagement.
 
@@ -43,17 +43,17 @@ Ineffective marketing strategies lead to wasted resources, lower engagement, hen
 
 
 
-### Business Question 3: How do customer behaviours vary across different segments? (127)
+### Business Question 3: How do customer behaviours vary across different segments?
 
 **Data and Analysis**: We analysed customer demographics from Question 1 to study digital engagement, product usage, and transactions via exploratory data analysis
 
 **Key Insight**: Cluster 0 makes more frequent higher-value withdrawals, while Cluster 2 dominates in frequent, higher-value deposits. Across all clusters, mean product ownership is equal for buyers and non-buyers. Cluster 1 buyers show higher CTR across platforms (except Instagram for Cluster 0)
 
-**Business Impact**: For Cluster 0, target ads during withdrawals or promote withdrawal-related products. For Cluster 1, boost CTR across social media, noting higher CTR with fewer impressions—reduce ad frequency. For Cluster 2, focus ads during deposits or highlight deposit-related products. For Cluster 3, cut ad volume on all platforms except Instagram.
+**Business Impact**: Understanding behavioural differences across segments enables the bank to tailor product offerings and marketing strategies more effectively. Additionally, recognising platform-specific engagement patterns allows for more targeted digital marketing, optimising ad placements to drive higher conversion rates. This data-driven approach enhances customer satisfaction, improves marketing efficiency, and maximises product adoption.
 
 
 
-### Business Question 4: What are the KPIs for assessing the success of marketing campaigns? (140)
+### Business Question 4: What are the KPIs for assessing the success of marketing campaigns? 
 
 **Data and Analysis**: We conducted researched to understand marketing funneling, taking reference from the various types of marketing campaigns conducted by companies and how these campaigns are typically assessed. 
 
@@ -63,7 +63,7 @@ Ineffective marketing strategies lead to wasted resources, lower engagement, hen
 
 
 
-### Business Question 5: How could real-time segmentation enhance the accuracy of our marketing campaigns? (147)
+### Business Question 5: How could real-time segmentation enhance the accuracy of our marketing campaigns? 
 
 **Data and Analysis:** Building on our model from Question 1, we incorporated real-time updates to observe how customer behaviour shift dynamically. By simulating real-time updates, we identified instances where customers moved between segments due to changes in their financial activity.
 
@@ -73,7 +73,7 @@ Ineffective marketing strategies lead to wasted resources, lower engagement, hen
 
 
 
-### Business Question 6: How can we predict individual customer preferences and needs for marketing purposes? (140)
+### Business Question 6: How can we predict individual customer preferences and needs for marketing purposes? 
 
 **Data and Analysis**: We utilised the UCI bank marketing data to build our customer behaviour predictive model. Our model consists of an ensemble of gradient boosting models for a one vs many approach to predict whether customers will buy bank products like loans and term deposits. Important features included days from the last contact, while features like employment and marital status were specific for different bank products' models.
 
@@ -83,7 +83,7 @@ Ineffective marketing strategies lead to wasted resources, lower engagement, hen
 
 
 
-### Business Question 7: What strategies can we implement to optimise marketing campaigns in real-time? (129)
+### Business Question 7: What strategies can we implement to optimise marketing campaigns in real-time?
 
 **Data and Analysis**: We built a dynamic engagement profile by tracking customer clicks and impressions. Using a threshold-based approach, we optimised ad delivery—customers with higher CTR receiving more ads for similar products on their most-used platform while low CTR saw ads discontinued. By updating engagement data regularly, marketing efforts remained responsive and personalised.
 
@@ -93,7 +93,7 @@ Ineffective marketing strategies lead to wasted resources, lower engagement, hen
 
 
 
-### Business Question 8: How can we measure and maximise the ROI for personalised marketing efforts? (138)
+### Business Question 8: How can we measure and maximise the ROI for personalised marketing efforts?
 
 **Data and Analysis**: We used feature engineering to derive new metrics and various seasonality factors in the campaign metrics dataset to build a XGBoost model for ROI prediction. For comparison, we plotted the importance of the features, with Cost Per Click (CPC) scoring the highest.
 
@@ -101,7 +101,9 @@ Ineffective marketing strategies lead to wasted resources, lower engagement, hen
 
 **Business Impact**: Marketing campaigns should incorporate hooks (e.g. highlighting rewarding cashback programmes for cards) to draw clicks and be conducted via affordable campaign types (e.g. email, influencers). Seasonality is unimportant, hence, bank marketing teams should aim for attractive campaigns that can drive traffic daily.
 
-### Business Question 9: How can we balance personalisation with cost-effectiveness in marketing campaigns? (125)
+
+
+### Business Question 9: How can we balance personalisation with cost-effectiveness in marketing campaigns?
 
 **Data and Analysis**: We developed a predictive and optimisation framework using customer demographics, recent transaction history, and current economic indicators. Models predicted response probability, optimal personalisation level and expected ROI. A budget-constrained optimisation algorithm ensured cost-effective marketing spend.
 
@@ -111,7 +113,7 @@ Ineffective marketing strategies lead to wasted resources, lower engagement, hen
 
 
 
-### Business Question 10: How can we use machine learning to predict and mitigate customer churn? (149)
+### Business Question 10: How can we use machine learning to predict and mitigate customer churn? 
 
 **Data and Analysis:** The first model used a banking customer churn dataset with actual labels, prioritising recall due to the high churn costs. Age and number of products are key predictors. The second model, trained on the UCI Credit Card dataset, required assumed churn definitions:
 
@@ -126,20 +128,22 @@ Bill amounts were the strongest predictors. Lacking labels, we balanced recall a
 **Business Impact:** To reduce churn, the bank should focus on key customer segments: engaging older customers with tailored support, encouraging single-product users to adopt more services, and assisting high-balance customers with debt management. By doing so, the bank can enhance customer loyalty, increase retention, and drive long-term profitability.
 
 
-## 3) Insights and Business Impact (137)
+## 3) Insights and Business Impact
+
 By proactively identifying customers at risk of churning, the bank can implement personalised retention strategies. This approach not only helps minimise customer attrition but also lowers acquisition costs. Enhancing customer satisfaction through tailored engagement strengthens loyalty, boosts lifetime value, and builds a sustainable competitive advantage.
 
 When evaluating a marketing campaign's success, it is important to keep in mind the objective of the marketing campaign. Different marketing campaigns have different goals, such as improving brand recognition and awareness or getting customers to buy a product. As such, we should avoid a one-size-fits-all approach but rather adapt our evaluation KPIs accordingly. By doing so, we can pinpoint areas of improvement with our marketing strategies, and be able to more efficiently utilise the resources allocated towards marketing, ultimately helping the bank cut unnecessary costs and increase ROI and profitability.
 
 
-## 4) Recommendations (128)
+## 4) Recommendations
+
 We can start with developing predictive models to segment customers based on behaviour and risk factors, enabling early identification of high-risk customers. Once identified, we can apply targeted retention strategies such as personalised promotions, exclusive offers, and tailored customer support. This approach aims to enhance customer loyalty, reduce churn, and improve long-term engagement and value for the bank.
 
 We can also leverage the KPIs identified to track and measure marketing success. By continuously monitoring these indicators, the bank can adjust its strategies in real-time, ensuring they remain aligned with customer needs and preferences. Additionally, continuous analysis will help identify underperforming areas, enabling the bank to reallocate marketing resources more efficiently and maximise the overall impact of its campaigns, ultimately leading to improved customer satisfaction and higher ROI.
 
 
 
-## 5) Conclusion and Next Steps (143)
+## 5) Conclusion and Next Steps
 
 By leveraging AI-driven personalised marketing, the bank can enhance customer retention, improve engagement, and optimise marketing spend. Identifying at-risk customers early and tailoring retention strategies boosts loyalty and profitability while refining KPIs ensures more effective campaign evaluations and resource allocation.
 
