@@ -1,4 +1,4 @@
-## Recommendations
+
 
 We can start with developing predictive models to segment customers based on behaviour and risk factors, enabling early identification of high-risk customers. Once identified, we can apply targeted retention strategies such as personalised promotions, exclusive offers, and tailored customer support. This approach aims to enhance customer loyalty, reduce churn, and improve long-term engagement and value for the bank.
 
