@@ -93,14 +93,13 @@ Ineffective marketing strategies lead to wasted resources, lower engagement, and
 
 
 
-### Business Question 8: How can we measure and maximise the ROI for personalised marketing efforts? (159)
+### Business Question 8: How can we measure and maximise the ROI for personalised marketing efforts? (135)
 
-**Data and Analysis**: We used feature engineering methods to derive new metrics like Cost Per Click (CPC), CTR and various seasonality factors in the campaign metrics dataset to build a XGBoost model to predict our ROI. For comparison, we plotted the importance of the features, with CPC, CTR, and Campaign Type scoring the highest.
+**Data and Analysis**: We used feature engineering to derive new metrics like Cost Per Click (CPC), CTR and various seasonality factors in the campaign metrics dataset to build a XGBoost model for ROI prediction. For comparison, we plotted the importance of the features, with CPC scoring the highest.
 
 **Key Insight**: With CPC attaining the highest importance score and by quite a considerable margin, this suggests that CPC is highly important in determining the ROI of a particular campaign. Conversely, seasonal factors like holidays and weekends generated minimal impact on ROI predictability.
 
-**Business Impact**: Marketing campaigns should incorporate an encaptivating hook to draw more clicks on their advertisements and conduct them via affordable campaign types (e.g. social media, influencers) to boost cost-effectiveness. Timing the campaign should not matter as much, instead, aim for attractive campaigns that drive traffic daily.
-
+**Business Impact**: Marketing campaigns should incorporate encaptivating hooks to draw clicks and conduct them via affordable campaign types (e.g. email, influencers) to boost cost-effectiveness. Seasonality should not matter as much, instead, aim for attractive campaigns that drive traffic daily.
 
 
 ### Business Question 9: How can we balance personalisation with cost-effectiveness in marketing campaigns? (125)
@@ -113,7 +112,7 @@ Ineffective marketing strategies lead to wasted resources, lower engagement, and
 
 
 
-### Business Question 10: How can we use machine learning to predict and mitigate customer churn? (165)
+### Business Question 10: How can we use machine learning to predict and mitigate customer churn? (140)
 
 **Data and Analysis:** The first model used a banking customer churn dataset with actual labels, prioritising recall due to the high churn costs. Age and number of products are key predictors. The second model, trained on the UCI Credit Card dataset, required assumed churn definitions. Customer churns if they:
 
@@ -131,11 +130,11 @@ Bill amounts were the strongest predictors. Lacking labels, we balanced recall a
 ## 3) Insights and Business Impact (137)
 By proactively identifying customers at risk of churning, the bank can implement personalised retention strategies. This approach not only helps minimise customer attrition but also lowers acquisition costs. Enhancing customer satisfaction through tailored engagement strengthens loyalty, boosts lifetime value, and builds a sustainable competitive advantage.
 
-When evaluating a marketing campaign's success, it is important to keep in mind the objective of the marketing campaign. Different marketing campaigns have different goals, such as improving brand recognition and visibility or getting customers to buy a product. As such, we should not use a one-size-fits-all approach but rather adapt our evaluation KPIs accordingly. By doing so, we can pinpoint areas of improvement with our marketing strategies, and be able to more efficiently utilise the resources allocated towards marketing, ultimately helping the bank cut unnecessary costs and increase ROI and profitability.
+When evaluating a marketing campaign's success, it is important to keep in mind the objective of the marketing campaign. Different marketing campaigns have different goals, such as improving brand recognition and awareness or getting customers to buy a product. As such, we should avoid a one-size-fits-all approach but rather adapt our evaluation KPIs accordingly. By doing so, we can pinpoint areas of improvement with our marketing strategies, and be able to more efficiently utilise the resources allocated towards marketing, ultimately helping the bank cut unnecessary costs and increase ROI and profitability.
 
 
 ## 4) Recommendations (128)
-We can start by developing predictive models to segment customers based on behaviour and risk factors, enabling early identification of high-risk customers. Once identified, we can apply personalised retention strategies such as targeted promotions, exclusive offers, and tailored customer support. This approach aims to enhance customer loyalty, reduce churn, and improve long-term engagement and value for the bank.
+We can start with developing predictive models to segment customers based on behaviour and risk factors, enabling early identification of high-risk customers. Once identified, we can apply targeted retention strategies such as personalised promotions, exclusive offers, and tailored customer support. This approach aims to enhance customer loyalty, reduce churn, and improve long-term engagement and value for the bank.
 
 We can also leverage the KPIs identified to better track and measure marketing success. By continuously monitoring these indicators, the bank can adjust its strategies in real-time, ensuring they remain aligned with customer needs and preferences. Additionally, continuous analysis will help identify underperforming areas, enabling the bank to reallocate marketing resources more efficiently and maximise the overall impact of its campaigns, ultimately leading to improved customer satisfaction and higher ROI.
 
