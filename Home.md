@@ -139,10 +139,10 @@ We can also leverage the KPIs identified to track and measure marketing success.
 
 
 
-## 5) Conclusion and Next Steps (127)
+## 5) Conclusion and Next Steps (143)
 
 By leveraging AI-driven personalised marketing, the bank can enhance customer retention, improve engagement, and optimise marketing spend. Identifying at-risk customers early and tailoring retention strategies boosts loyalty and profitability while refining KPIs ensures more effective campaign evaluations and resource allocation.
 
-Moving forward, integrating real-time predictive models will enable proactive engagement by responding to customer behaviour as they happen. Additionally, conducting rigorous impact assessments of personalised campaigns will provide data-driven validation of their effectiveness, ensuring continuous optimisation. Developing a cost-effective AI model that balances performance with scalability will be essential for long-term success. By continuously refining strategies based on real-time data, customer feedback, and performance metrics, the bank can drive higher customer satisfaction, maximise return on investment, and maintain a strong competitive edge in the evolving financial landscape.
+Moving forward, integrating real-time predictive models will enable proactive engagement by responding to customer behaviour as they happen. Banks should explore new database infrastructures or cloud solutions to maintain real-time data streams. This would be crucial for the training of future prediction models. Additionally, conducting rigorous impact assessments of personalised campaigns will provide data-driven validation of their effectiveness, ensuring continuous optimisation. Developing a cost-effective AI model that balances performance with scalability will be essential for long-term success. By continuously refining strategies based on real-time data, the bank can retain their customer base and maintain a strong competitive edge in the evolving financial landscape.
 
 
