@@ -1,0 +1,5 @@
+## Recommendations
+
+We can start with developing predictive models to segment customers based on behaviour and risk factors, enabling early identification of high-risk customers. Once identified, we can apply targeted retention strategies such as personalised promotions, exclusive offers, and tailored customer support. This approach aims to enhance customer loyalty, reduce churn, and improve long-term engagement and value for the bank.
+
+We can also leverage the KPIs identified to track and measure marketing success. By continuously monitoring these indicators, the bank can adjust its strategies in real-time, ensuring they remain aligned with customer needs and preferences. Additionally, continuous analysis will help identify underperforming areas, enabling the bank to reallocate marketing resources more efficiently and maximise the overall impact of its campaigns, ultimately leading to improved customer satisfaction and higher ROI.
