@@ -1,5 +1,3 @@
-# Welcome to DSA3101 Group 13 Project Wiki!
-
 ## Project Overview
 
 **Objective:**
