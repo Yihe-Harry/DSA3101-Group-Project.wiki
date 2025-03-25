@@ -99,7 +99,7 @@ Ineffective marketing strategies lead to wasted resources, lower engagement, hen
 
 **Key Insight**: With CPC attaining the highest importance score and by quite a considerable margin, this suggests that CPC is highly important in determining the ROI of a particular campaign. Conversely, seasonal factors like holidays and weekends generated minimal impact on ROI predictability.
 
-**Business Impact**: Marketing campaigns should incorporate hooks (e.g. highlighting rewarding cashback programmes for cards) to draw clicks and be conducted via affordable campaign types (e.g. email, influencers). Seasonality is unimportant, hence, bank marketing teams should aim for attractive campaigns that can drive traffic daily.
+**Business Impact**: Marketing campaigns should incorporate hooks (e.g. highlighting rewarding cashback programmes for cards) to draw clicks and be conducted via affordable campaign types (e.g. email, influencers). Seasonality is unimportant, hence, bank marketing teams should aim for attractive campaigns that drive consistent traffic daily.
 
 
 
