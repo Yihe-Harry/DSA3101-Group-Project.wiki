@@ -111,13 +111,13 @@ Ineffective marketing strategies lead to wasted resources, lower engagement, hen
 
 
 
-### Business Question 10: How can we use machine learning to predict and mitigate customer churn? (163)
+### Business Question 10: How can we use machine learning to predict and mitigate customer churn? (149)
 
-**Data and Analysis:** The first model used a banking customer churn dataset with actual labels, prioritising recall due to the high churn costs. Age and number of products are key predictors. The second model, trained on the UCI Credit Card dataset, required assumed churn definitions. Customer churns if they:
+**Data and Analysis:** The first model used a banking customer churn dataset with actual labels, prioritising recall due to the high churn costs. Age and number of products are key predictors. The second model, trained on the UCI Credit Card dataset, required assumed churn definitions:
 
-* Have no payments for the last two months
-* Have decreased card usage over the past three months
-* Make large, sudden payments to settle their debt.
+* No payments for two months
+* Decreased card usage over three months
+* Large, sudden debt payments
 
 Bill amounts were the strongest predictors. Lacking labels, we balanced recall and F1. Both models use Random Forest.
 
